@@ -1,8 +1,11 @@
+from pathlib import Path
 import pandas as pd
+
+BASE_DIR = Path(__file__).resolve().parent
 
 print("1. Loading protein names and annotations dictionary...")
 # Load protein info (uncompressed .txt file)
-info_path = "d:/SocialNetworks/data/9606.protein.info.v12.0.txt"
+info_path = BASE_DIR / "data" / "9606.protein.info.v12.0.txt"
 info_df = pd.read_csv(info_path, sep="\t")
 
 # Create lookup dictionary: ENSP ID -> Human Gene Symbol (e.g. TP53)
@@ -12,7 +15,7 @@ id_to_size = dict(zip(info_df["#string_protein_id"], info_df["protein_size"]))
 print(f"   Loaded {len(id_to_name)} protein definitions.")
 
 print("2. Loading physical interactions...")
-links_path = "d:/SocialNetworks/data/9606.protein.physical.links.v12.5.txt"
+links_path = BASE_DIR / "data" / "9606.protein.physical.links.v12.5.txt"
 links_df = pd.read_csv(links_path, sep=" ")
 
 # Filter for Highest Confidence physical binding (Score >= 900 / 1000)
@@ -35,7 +38,7 @@ final_edges = clean_edges.drop_duplicates(subset=["u", "v"])[["u", "v", "combine
 final_edges.columns = ["source", "target", "confidence_score"]
 
 # Save Clean Edges CSV for Cytoscape and NetworkX
-edges_out = "d:/SocialNetworks/data/clean_human_ppi.csv"
+edges_out = BASE_DIR / "data" / "clean_human_ppi.csv"
 final_edges.to_csv(edges_out, index=False)
 
 # Collect all unique proteins present in the network
@@ -53,7 +56,7 @@ for p_id, name in id_to_name.items():
         })
 
 nodes_df = pd.DataFrame(node_meta).drop_duplicates(subset=["gene_name"])
-nodes_out = "d:/SocialNetworks/data/clean_protein_metadata.csv"
+nodes_out = BASE_DIR / "data" / "clean_protein_metadata.csv"
 nodes_df.to_csv(nodes_out, index=False)
 
 print("\n" + "="*50)

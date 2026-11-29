@@ -1,0 +1,302 @@
+{
+  "seed": 42,
+  "score_threshold": 900,
+  "universe": "LCC of >=900 graph",
+  "lcc_nodes": 10196,
+  "lcc_edges": 69580,
+  "spanning_tree_edges_forced_into_feature_graph": 10195,
+  "feature_graph_edges": 41748,
+  "train_pos": 13916,
+  "train_neg": 13916,
+  "test_pos": 13916,
+  "test_neg": 13916,
+  "neg_ratio": 1,
+  "negative_sampling": "uniform random LCC pairs absent from raw STRING physical file at any score",
+  "feature_graph_louvain_communities": 55,
+  "feature_graph_modularity_q": 0.8212082739413616,
+  "betweenness_k": 500,
+  "before_sna_features": [
+    "protein_size_u",
+    "protein_size_v",
+    "size_diff",
+    "size_ratio",
+    "annot_tfidf_cosine",
+    "shared_keywords"
+  ],
+  "sna_only_features": [
+    "common_neighbors",
+    "jaccard",
+    "adamic_adar",
+    "resource_allocation",
+    "preferential_attachment",
+    "l3_score",
+    "shortest_path_dist",
+    "same_community",
+    "degree_sum",
+    "degree_diff",
+    "betweenness_sum",
+    "betweenness_diff",
+    "closeness_sum",
+    "closeness_diff",
+    "pagerank_sum",
+    "pagerank_diff",
+    "clustering_sum",
+    "clustering_diff"
+  ],
+  "after_sna_features": [
+    "protein_size_u",
+    "protein_size_v",
+    "size_diff",
+    "size_ratio",
+    "annot_tfidf_cosine",
+    "shared_keywords",
+    "common_neighbors",
+    "jaccard",
+    "adamic_adar",
+    "resource_allocation",
+    "preferential_attachment",
+    "l3_score",
+    "shortest_path_dist",
+    "same_community",
+    "degree_sum",
+    "degree_diff",
+    "betweenness_sum",
+    "betweenness_diff",
+    "closeness_sum",
+    "closeness_diff",
+    "pagerank_sum",
+    "pagerank_diff",
+    "clustering_sum",
+    "clustering_diff"
+  ],
+  "checks": {
+    "feature_graph_disjoint_from_train_targets": true,
+    "feature_graph_disjoint_from_test_targets": true,
+    "train_test_positive_disjoint": true,
+    "train_test_negative_disjoint": true,
+    "negatives_absent_from_raw_string_any_score": true,
+    "partition_covers_all_lcc_edges": true,
+    "feature_graph_connected": true,
+    "feature_graph_no_isolated_nodes": true,
+    "all_feature_matrices_finite_no_nan": true
+  },
+  "pair_feature_means_by_label": {
+    "train": {
+      "annot_tfidf_cosine": {
+        "0": 0.0152,
+        "1": 0.2204
+      },
+      "shared_keywords": {
+        "0": 0.1163,
+        "1": 0.8965
+      },
+      "size_ratio": {
+        "0": 0.5081,
+        "1": 0.5653
+      },
+      "common_neighbors": {
+        "0": 0.0076,
+        "1": 6.9404
+      },
+      "jaccard": {
+        "0": 0.0005,
+        "1": 0.1886
+      },
+      "adamic_adar": {
+        "0": 0.0021,
+        "1": 2.1637
+      },
+      "preferential_attachment": {
+        "0": 61.5888,
+        "1": 783.6431
+      },
+      "l3_score": {
+        "0": 0.0057,
+        "1": 5.425
+      },
+      "shortest_path_dist": {
+        "0": 5.7746,
+        "1": 2.1634
+      },
+      "same_community": {
+        "0": 0.029,
+        "1": 0.817
+      },
+      "degree_sum": {
+        "0": 15.7948,
+        "1": 50.8638
+      },
+      "pagerank_sum": {
+        "0": 0.0002,
+        "1": 0.0004
+      },
+      "clustering_sum": {
+        "0": 0.5333,
+        "1": 0.6251
+      }
+    },
+    "test": {
+      "annot_tfidf_cosine": {
+        "0": 0.0155,
+        "1": 0.2187
+      },
+      "shared_keywords": {
+        "0": 0.1212,
+        "1": 0.8801
+      },
+      "size_ratio": {
+        "0": 0.5081,
+        "1": 0.5631
+      },
+      "common_neighbors": {
+        "0": 0.0065,
+        "1": 6.9465
+      },
+      "jaccard": {
+        "0": 0.0005,
+        "1": 0.1891
+      },
+      "adamic_adar": {
+        "0": 0.0016,
+        "1": 2.1649
+      },
+      "preferential_attachment": {
+        "0": 64.1549,
+        "1": 776.4224
+      },
+      "l3_score": {
+        "0": 0.0053,
+        "1": 5.449
+      },
+      "shortest_path_dist": {
+        "0": 5.7458,
+        "1": 2.1617
+      },
+      "same_community": {
+        "0": 0.0304,
+        "1": 0.8152
+      },
+      "degree_sum": {
+        "0": 16.1541,
+        "1": 51.0116
+      },
+      "pagerank_sum": {
+        "0": 0.0002,
+        "1": 0.0004
+      },
+      "clustering_sum": {
+        "0": 0.5266,
+        "1": 0.6244
+      }
+    },
+    "train_hard": {
+      "annot_tfidf_cosine": {
+        "0": 0.0602,
+        "1": 0.2204
+      },
+      "shared_keywords": {
+        "0": 0.399,
+        "1": 0.8965
+      },
+      "size_ratio": {
+        "0": 0.5388,
+        "1": 0.5653
+      },
+      "common_neighbors": {
+        "0": 1.3377,
+        "1": 6.9404
+      },
+      "jaccard": {
+        "0": 0.1495,
+        "1": 0.1886
+      },
+      "adamic_adar": {
+        "0": 0.5138,
+        "1": 2.1637
+      },
+      "preferential_attachment": {
+        "0": 122.3635,
+        "1": 783.6431
+      },
+      "l3_score": {
+        "0": 0.3816,
+        "1": 5.425
+      },
+      "shortest_path_dist": {
+        "0": 2.0,
+        "1": 2.1634
+      },
+      "same_community": {
+        "0": 0.6171,
+        "1": 0.817
+      },
+      "degree_sum": {
+        "0": 24.8998,
+        "1": 50.8638
+      },
+      "pagerank_sum": {
+        "0": 0.0003,
+        "1": 0.0004
+      },
+      "clustering_sum": {
+        "0": 0.4421,
+        "1": 0.6251
+      }
+    },
+    "test_hard": {
+      "annot_tfidf_cosine": {
+        "0": 0.0561,
+        "1": 0.2187
+      },
+      "shared_keywords": {
+        "0": 0.4164,
+        "1": 0.8801
+      },
+      "size_ratio": {
+        "0": 0.5345,
+        "1": 0.5631
+      },
+      "common_neighbors": {
+        "0": 1.376,
+        "1": 6.9465
+      },
+      "jaccard": {
+        "0": 0.1303,
+        "1": 0.1891
+      },
+      "adamic_adar": {
+        "0": 0.4744,
+        "1": 2.1649
+      },
+      "preferential_attachment": {
+        "0": 148.9011,
+        "1": 776.4224
+      },
+      "l3_score": {
+        "0": 0.4147,
+        "1": 5.449
+      },
+      "shortest_path_dist": {
+        "0": 2.0,
+        "1": 2.1617
+      },
+      "same_community": {
+        "0": 0.5859,
+        "1": 0.8152
+      },
+      "degree_sum": {
+        "0": 27.0326,
+        "1": 51.0116
+      },
+      "pagerank_sum": {
+        "0": 0.0003,
+        "1": 0.0004
+      },
+      "clustering_sum": {
+        "0": 0.4625,
+        "1": 0.6244
+      }
+    }
+  },
+  "hard_negative_sampling": "2-hop random walk in G_feat (shortest-path distance exactly 2), absent from raw STRING"
+}

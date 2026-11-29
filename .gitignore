@@ -6,6 +6,9 @@ ThisYearMaterials/
 data/9606.*.txt
 data/*.gz
 
+# Optional 2-hop hard-negative benchmark CSVs (generated via --include-hard)
+data/part_b/*_pairs_hard.csv
+
 # Python caches & environments
 __pycache__/
 *.py[cod]

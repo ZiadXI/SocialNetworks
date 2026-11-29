@@ -25,8 +25,13 @@ Average Degree <k>     : 12.3749
 Median Degree          : 5.0
 Min / Max Degree       : 1 / 292
 Power-Law Exponent     : gamma = 2.038 (Log-Log R^2 = 0.915, k >= 5)
+Power-Law MLE (Clauset): gamma = 1.823 +/- 0.011 (n_tail = 6,010, k_min = 5)
+Power-Law MLE, KS k_min: gamma = 3.489 +/- 0.087 (k_min = 42, n_tail = 819, KS D = 0.0371)
 Avg Clustering (C)     : 0.4692
 Global Transitivity    : 0.4829
+Total Triangles        : 467,701
+Degree Assortativity r : 0.2927
+Max k-core (degeneracy): 53
 
 3. CONNECTIVITY, SPECIAL STRUCTURES & SMALL-WORLD CHECK
 --------------------------------------------------
@@ -40,6 +45,8 @@ Avg Path Length (GCC)  : 4.9764 hops (Exact)
 Small-World Verification (vs Random G(10196, <k>=13.65)):
   - Clustering : C_actual = 0.4692  >>  C_random = 0.00134 (351x higher!)
   - Path Length: L_actual = 4.9764  ~   L_random = 3.5314
+  - Small-world sigma = (C_gcc/C_rand)/(L/L_rand) = 257.2  (sigma > 1 => small-world)
+Shortest-path length histogram (ordered GCC pairs): {1: 139160, 2: 1404046, 3: 9952456, 4: 27769716, 5: 32141916, 6: 20238102, 7: 8532708, 8: 2744532, 9: 755624, 10: 205224, 11: 51510, 12: 11064, 13: 1788, 14: 320, 15: 44, 16: 10}
 
 4. CENTRALITY MEASURES — TOP 10 PROTEINS
 --------------------------------------------------
@@ -100,11 +107,16 @@ Modularity Score (Q)   : 0.8146  (Strong community structure > 0.30)
 Top 5 Largest Biological Communities:
   Community C0 (1,068 proteins) | Top Hubs: EGFR, GRB2, MAPT, COPS5, DYNLL1
       Lead Protein Role: Epidermal growth factor receptor
+      Distinctive annotation terms (c-TF-IDF): signaling, kinase, receptor, activation, growth, proliferation
   Community C1 (771 proteins) | Top Hubs: RPS27A, UBC, UBA52, TP53, H4C6
       Lead Protein Role: Ubiquitin-40S ribosomal protein S27a
+      Distinctive annotation terms (c-TF-IDF): histone, repair, replication, chromatin, ubiquitin, damage
   Community C2 (634 proteins) | Top Hubs: TRAF6, TRAF2, SQSTM1, BIRC2, BTRC
       Lead Protein Role: TNF receptor-associated factor 6
+      Distinctive annotation terms (c-TF-IDF): nf-kappa-b, activation, apoptosis, mitochondrial, innate, membrane
   Community C3 (554 proteins) | Top Hubs: HDAC1, ACTB, ACTG1, RBBP4, HDAC2
       Lead Protein Role: Histone deacetylase 1
+      Distinctive annotation terms (c-TF-IDF): transcriptional, transcription, genes, histone, chromatin, actin
   Community C4 (501 proteins) | Top Hubs: DCTN1, AP2B1, CAPZB, RAB7A, AP2M1
       Lead Protein Role: Dynactin subunit 1
+      Distinctive annotation terms (c-TF-IDF): trafficking, vesicles, transport, membrane, sorting, endosomal

@@ -1,0 +1,602 @@
+{
+  "N": 11442,
+  "E": 70797,
+  "e_max": 65453961,
+  "density": 0.0010816304913922627,
+  "sparsity_pct": 99.89184640402011,
+  "sum_degrees": 141594,
+  "avg_degree": 12.374934452018877,
+  "median_degree": 5.0,
+  "min_degree": 1,
+  "max_degree": 292,
+  "gamma_ls": 2.038442093121594,
+  "gamma_ls_r2": 0.915190749131868,
+  "gamma_mle": 1.8228391011774434,
+  "gamma_mle_se": 0.01061396582904102,
+  "n_tail": 6010,
+  "power_law_ks": {
+    "k_min": 42,
+    "gamma": 3.4894415804601615,
+    "se": 0.08698812869004782,
+    "n_tail": 819,
+    "ks_D": 0.03707668274445908
+  },
+  "avg_clustering": 0.46921276368589476,
+  "giant_clustering": 0.48515935887077183,
+  "transitivity": 0.482863061072015,
+  "total_triangles": 467701,
+  "assortativity": 0.2926890685984662,
+  "max_core": 53,
+  "num_components": 443,
+  "n_giant": 10196,
+  "e_giant": 69580,
+  "giant_pct": 89.1102954029016,
+  "num_dyads": 272,
+  "num_triads_comp": 98,
+  "num_small_comp": 438,
+  "num_bridges": 2228,
+  "num_articulation": 1524,
+  "diameter_giant": 16,
+  "avg_path_giant": 4.976397537158404,
+  "path_hist": {
+    "1": 139160,
+    "2": 1404046,
+    "3": 9952456,
+    "4": 27769716,
+    "5": 32141916,
+    "6": 20238102,
+    "7": 8532708,
+    "8": 2744532,
+    "9": 755624,
+    "10": 205224,
+    "11": 51510,
+    "12": 11064,
+    "13": 1788,
+    "14": 320,
+    "15": 44,
+    "16": 10
+  },
+  "avg_k_giant": 13.648489603766183,
+  "c_random": 0.0013386121620013911,
+  "l_random": 3.531393034963313,
+  "sw_sigma": 257.19388379375334,
+  "num_communities": 495,
+  "modularity_q": 0.8146047417654034,
+  "comm_sizes_top15": [
+    1068,
+    771,
+    634,
+    554,
+    501,
+    476,
+    417,
+    416,
+    372,
+    315,
+    287,
+    284,
+    281,
+    266,
+    263
+  ],
+  "comm_terms": {
+    "0": [
+      "signaling",
+      "kinase",
+      "receptor",
+      "activation",
+      "growth",
+      "proliferation"
+    ],
+    "1": [
+      "histone",
+      "repair",
+      "replication",
+      "chromatin",
+      "ubiquitin",
+      "damage"
+    ],
+    "2": [
+      "nf-kappa-b",
+      "activation",
+      "apoptosis",
+      "mitochondrial",
+      "innate",
+      "membrane"
+    ],
+    "3": [
+      "transcriptional",
+      "transcription",
+      "genes",
+      "histone",
+      "chromatin",
+      "actin"
+    ],
+    "4": [
+      "trafficking",
+      "vesicles",
+      "transport",
+      "membrane",
+      "sorting",
+      "endosomal"
+    ],
+    "5": [
+      "splicing",
+      "pre-mrna",
+      "spliceosome",
+      "nuclear",
+      "mrna",
+      "ribonucleoprotein"
+    ],
+    "6": [
+      "chaperone",
+      "tubulin",
+      "folding",
+      "microtubules",
+      "threonine-protein",
+      "serine"
+    ],
+    "7": [
+      "receptor",
+      "g-protein",
+      "coupled",
+      "cyclase",
+      "chemokine",
+      "adenylate"
+    ],
+    "8": [
+      "signaling",
+      "canonical",
+      "beta-catenin",
+      "adhesion",
+      "frizzled",
+      "similarity"
+    ],
+    "9": [
+      "ribosomal",
+      "nucleolar",
+      "ribosome",
+      "processing",
+      "eukaryotic",
+      "biogenesis"
+    ]
+  },
+  "comm_top_hubs": {
+    "0": [
+      "EGFR",
+      "GRB2",
+      "MAPT",
+      "COPS5",
+      "DYNLL1"
+    ],
+    "1": [
+      "RPS27A",
+      "UBC",
+      "UBA52",
+      "TP53",
+      "H4C6"
+    ],
+    "2": [
+      "TRAF6",
+      "TRAF2",
+      "SQSTM1",
+      "BIRC2",
+      "BTRC"
+    ],
+    "3": [
+      "HDAC1",
+      "ACTB",
+      "ACTG1",
+      "RBBP4",
+      "HDAC2"
+    ],
+    "4": [
+      "DCTN1",
+      "AP2B1",
+      "CAPZB",
+      "RAB7A",
+      "AP2M1"
+    ],
+    "5": [
+      "SNRPE",
+      "SNRPB",
+      "SNRPD3",
+      "SNRPF",
+      "SNRPG"
+    ],
+    "6": [
+      "RUVBL1",
+      "RUVBL2",
+      "HSP90AB1",
+      "HSP90AA1",
+      "HSPA8"
+    ],
+    "7": [
+      "GNB1",
+      "GNAI1",
+      "GNAI3",
+      "GNAS",
+      "GNAI2"
+    ],
+    "8": [
+      "CTNNB1",
+      "APC2",
+      "APC",
+      "LRRK2",
+      "CDH1"
+    ],
+    "9": [
+      "RACK1",
+      "RPS6",
+      "RPS9",
+      "RPS13",
+      "RPS23"
+    ]
+  },
+  "top10": {
+    "degree": [
+      [
+        "RPS27A",
+        292,
+        1
+      ],
+      [
+        "UBC",
+        274,
+        1
+      ],
+      [
+        "UBA52",
+        244,
+        1
+      ],
+      [
+        "NUDCD1",
+        228,
+        17
+      ],
+      [
+        "TP53",
+        225,
+        1
+      ],
+      [
+        "EGFR",
+        194,
+        0
+      ],
+      [
+        "H4C6",
+        189,
+        1
+      ],
+      [
+        "H3C1",
+        183,
+        1
+      ],
+      [
+        "EP300",
+        177,
+        1
+      ],
+      [
+        "UBB",
+        176,
+        1
+      ]
+    ],
+    "strength": [
+      [
+        "RPS27A",
+        273.031,
+        1
+      ],
+      [
+        "UBC",
+        261.075,
+        1
+      ],
+      [
+        "UBA52",
+        225.107,
+        1
+      ],
+      [
+        "TP53",
+        217.615,
+        1
+      ],
+      [
+        "NUDCD1",
+        206.205,
+        17
+      ],
+      [
+        "EGFR",
+        187.881,
+        0
+      ],
+      [
+        "H4C6",
+        179.616,
+        1
+      ],
+      [
+        "H3C1",
+        171.714,
+        1
+      ],
+      [
+        "HDAC1",
+        169.662,
+        3
+      ],
+      [
+        "EP300",
+        168.698,
+        1
+      ]
+    ],
+    "betweenness": [
+      [
+        "NUDCD1",
+        0.095935,
+        17
+      ],
+      [
+        "TP53",
+        0.053321,
+        1
+      ],
+      [
+        "EGFR",
+        0.050523,
+        0
+      ],
+      [
+        "MAPT",
+        0.042541,
+        0
+      ],
+      [
+        "GNB1",
+        0.032144,
+        7
+      ],
+      [
+        "UBC",
+        0.031717,
+        1
+      ],
+      [
+        "RPS27A",
+        0.030952,
+        1
+      ],
+      [
+        "CTNNB1",
+        0.024832,
+        8
+      ],
+      [
+        "ACTB",
+        0.023637,
+        3
+      ],
+      [
+        "HDAC1",
+        0.0214,
+        3
+      ]
+    ],
+    "closeness": [
+      [
+        "TP53",
+        0.285512,
+        1
+      ],
+      [
+        "NUDCD1",
+        0.280877,
+        17
+      ],
+      [
+        "RPS27A",
+        0.277294,
+        1
+      ],
+      [
+        "UBC",
+        0.276728,
+        1
+      ],
+      [
+        "MAPT",
+        0.275327,
+        0
+      ],
+      [
+        "EGFR",
+        0.274123,
+        0
+      ],
+      [
+        "CTNNB1",
+        0.268706,
+        8
+      ],
+      [
+        "HSP90AA1",
+        0.268096,
+        6
+      ],
+      [
+        "HSP90AB1",
+        0.265751,
+        6
+      ],
+      [
+        "HDAC1",
+        0.265161,
+        3
+      ]
+    ],
+    "harmonic_closeness": [
+      [
+        "TP53",
+        0.320497,
+        1
+      ],
+      [
+        "NUDCD1",
+        0.31495,
+        17
+      ],
+      [
+        "RPS27A",
+        0.312151,
+        1
+      ],
+      [
+        "UBC",
+        0.311806,
+        1
+      ],
+      [
+        "EGFR",
+        0.303916,
+        0
+      ],
+      [
+        "MAPT",
+        0.302772,
+        0
+      ],
+      [
+        "CTNNB1",
+        0.298035,
+        8
+      ],
+      [
+        "UBA52",
+        0.296837,
+        1
+      ],
+      [
+        "HDAC1",
+        0.295576,
+        3
+      ],
+      [
+        "HSP90AA1",
+        0.29456,
+        6
+      ]
+    ],
+    "pagerank": [
+      [
+        "GNB1",
+        0.002174,
+        7
+      ],
+      [
+        "NUDCD1",
+        0.002101,
+        17
+      ],
+      [
+        "GNAI1",
+        0.001615,
+        7
+      ],
+      [
+        "UBC",
+        0.001439,
+        1
+      ],
+      [
+        "EGFR",
+        0.001435,
+        0
+      ],
+      [
+        "TP53",
+        0.001325,
+        1
+      ],
+      [
+        "TRIM28",
+        0.001272,
+        27
+      ],
+      [
+        "RPS27A",
+        0.001135,
+        1
+      ],
+      [
+        "HDAC1",
+        0.00102,
+        3
+      ],
+      [
+        "EP300",
+        0.000952,
+        1
+      ]
+    ],
+    "eigenvector": [
+      [
+        "H4C6",
+        0.125173,
+        1
+      ],
+      [
+        "H3C12",
+        0.118777,
+        1
+      ],
+      [
+        "H3C13",
+        0.118175,
+        1
+      ],
+      [
+        "H3-3B",
+        0.117583,
+        1
+      ],
+      [
+        "H4C14",
+        0.116096,
+        1
+      ],
+      [
+        "H4C9",
+        0.115977,
+        1
+      ],
+      [
+        "H4C4",
+        0.11579,
+        1
+      ],
+      [
+        "H4C5",
+        0.11579,
+        1
+      ],
+      [
+        "H4C13",
+        0.11579,
+        1
+      ],
+      [
+        "H4C2",
+        0.11579,
+        1
+      ]
+    ]
+  }
+}

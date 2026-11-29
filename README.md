@@ -3,7 +3,7 @@
 **Course:** Introduction to Social Networks — Alexandria University, Faculty of Computers & Data Science (FCDS)  
 **Dataset:** [STRING Database v12.5](https://string-db.org/) — *Homo sapiens* (`9606`) Physical Subnetwork (Highest Confidence $\ge 900$)
 
-> ### 🚀 **Part B Team — Start Here!**
+> ###  **Part B Team — Start Here!**
 > * **Zero prior context?** Read **[`PART_B_GUIDE.md`](PART_B_GUIDE.md)** first—it explains the whole project in 60 seconds, walks through **Rubric B1–B6**, and includes a 15-line starter script.
 > * **Your ML Data (Already Split & Zero-Leakage):** Load **`data/part_b/train_pairs.csv`** (`27,832` rows) and **`data/part_b/test_pairs.csv`** (`27,832` rows). Both contain all **6 Before-SNA** and **24 After-SNA** features ready to train.
 > * **Complete Part A Report (10 Pages):** Open **[`Project_Report_PartA_Human_PPI_Network.pdf`](Project_Report_PartA_Human_PPI_Network.pdf)**.

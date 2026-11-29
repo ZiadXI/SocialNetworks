@@ -58,6 +58,7 @@ class TestPartAAndPartBSplit(unittest.TestCase):
         # Ensure pruned/confusing files remain absent
         for obsolete in (
             "PROJECT_PART_A_ROADMAP.md",
+            "build_part_a_report_pdf.py",
             "output/node_features_for_ml.csv",
             "output/full_human_ppi.graphml",
             "output/top300_core_ppi_cytoscape.csv",

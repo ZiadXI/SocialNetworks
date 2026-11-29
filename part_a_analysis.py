@@ -633,7 +633,7 @@ def main() -> None:
     report_out.write_text(report_text, encoding="utf-8")
     logger.info("Saved complete report to %s", report_out)
 
-    # 11. Machine-readable metrics (consumed by build_part_a_report_pdf.py)
+    # 11. Machine-readable metrics summary
     top10 = {
         col: features_df.nlargest(10, col)[["gene_name", col, "community_id"]].values.tolist()
         for col in ["degree", "strength", "betweenness", "closeness", "harmonic_closeness", "pagerank", "eigenvector"]

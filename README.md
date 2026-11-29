@@ -60,7 +60,6 @@ Purely from graph topology (without biological labels), **Louvain Modularity Opt
 ├── clean_data.py                              # Step 1: Raw STRING -> simple undirected PPI graph
 ├── part_a_analysis.py                         # Step 2: Part A SNA metrics, centralities, Louvain & figures
 ├── prepare_part_b_split.py                    # Step 3: Zero-leakage Part B train/test split & 24 features
-├── build_part_a_report_pdf.py                 # Step 4: Builds the 10-page Part A PDF report
 ├── data/
 │   ├── clean_human_ppi.csv                    # Full cleaned undirected edge list (11,442 nodes, 70,797 edges)
 │   ├── clean_protein_metadata.csv             # Protein HGNC symbols, amino-acid sizes & text annotations
@@ -102,6 +101,5 @@ Purely from graph topology (without biological labels), **Louvain Modularity Opt
    ```bash
    python part_a_analysis.py
    python prepare_part_b_split.py
-   python build_part_a_report_pdf.py
    ```
    *(Note: `clean_data.py` and `prepare_part_b_split.py` only need raw `9606.protein.physical.links.v12.5.txt` and `9606.protein.info.v12.0.txt` from [STRING](https://string-db.org/cgi/download) if rebuilding from raw dumps; all cleaned & split CSVs are already committed in `data/`.)*
